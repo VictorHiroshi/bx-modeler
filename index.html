@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#14181d" />
+    <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
+    <meta name="description" content="Bˣ modeler." />
+    <title>Bˣ modeler</title>
+  </head>
+  <body>
+    <div class="app-shell">
+      <header class="topbar">
+        <h1>Bˣ modeler</h1>
+        <span class="milestone">Fundação M0</span>
+      </header>
+
+      <div class="workspace">
+        <main class="viewport" aria-labelledby="viewport-title">
+          <div class="placeholder">
+            <p class="placeholder-code" aria-hidden="true">X · Y · Z</p>
+            <h2 id="viewport-title">Visualizador 3D</h2>
+            <p>A cena geométrica será implementada no M1.</p>
+          </div>
+        </main>
+
+        <aside class="sidebar" aria-labelledby="menu-title">
+          <h2 id="menu-title">Menu de edição</h2>
+          <p>Os controles geométricos serão introduzidos no M1.</p>
+          <dl class="conventions">
+            <div>
+              <dt>Unidade</dt>
+              <dd>milímetros</dd>
+            </div>
+            <div>
+              <dt>Estado</dt>
+              <dd>não persistente</dd>
+            </div>
+          </dl>
+        </aside>
+      </div>
+    </div>
+
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>
